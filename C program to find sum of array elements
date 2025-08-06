@@ -1,0 +1,13 @@
+//C program to find sum of array elements
+#include<stdio.h>
+int main()
+{
+    int x;
+    int num[5] ={1,30,40,70,4};//Example
+    int f=0;
+    for (x=0; x<=4; x++){
+        f=f+num[x];
+    }
+    printf("%d", f);
+    return 0;
+}
